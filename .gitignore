@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+
+# Dataset (download separately, see README)
+Dataset/
+*.bmp
+
+# Large generated outputs (regenerate with `python main.py`)
+results/cache/
+# 600 MB of aligned images: keep only the demo image's examples
+results/registration/*
+!results/registration/ISIC_0014941_*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

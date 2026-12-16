@@ -1,0 +1,2 @@
+diagnosis,jaccard_mean,jaccard_count,dice_mean,dice_count,accuracy_mean,accuracy_count
+Unknown,0.527222026634034,600,0.6307653091679399,600,0.8513990700345149,600

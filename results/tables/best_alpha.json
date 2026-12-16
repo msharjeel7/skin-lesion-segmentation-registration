@@ -1,0 +1,14 @@
+{
+  "best_alpha": 0.89,
+  "criterion": "max mean accuracy (tie: Jaccard)",
+  "n_images": 150,
+  "jaccard": 0.49634183230793866,
+  "dice": 0.5994830288005121,
+  "accuracy": 0.8739109740183676,
+  "ref_alpha": 0.91,
+  "at_ref_alpha": {
+    "jaccard": 0.495551744333417,
+    "dice": 0.5977413995359268,
+    "accuracy": 0.8706388121020626
+  }
+}
