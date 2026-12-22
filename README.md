@@ -362,4 +362,4 @@ Python 3.11 and OpenCV 4.11 / 4.14.
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Muhammad Sharjeel.
